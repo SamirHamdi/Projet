@@ -39,13 +39,13 @@ function afficherMenu() {
         return;
     }
 
-    // Organiser les plats par catégorie
-    const platsParCategorie = {
-        entree: [],
-        plat: [],
-        boisson: [],
-        dessert: []
-    };i
+// Organiser les plats par catégorie
+const platsParCategorie = {
+    entree: [],
+    plat: [],
+    boisson: [],
+    dessert: []
+};
 
     // Remplir chaque catégorie
     menu.forEach((plat) => {
@@ -95,7 +95,7 @@ document.getElementById('nom-plat')?.addEventListener('keypress', (e) => {
     }
 });
   
-
+     
 
 
 
